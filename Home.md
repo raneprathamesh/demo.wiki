@@ -1,0 +1,19 @@
+Welcome to the demo wiki!
+###  function tree
+|    robotic arm    |      |        |     |
+| ----------        | ------ | ------ | ---------|
+ | hold robotic arm-> | provision to rotate the robotic arm around the base -> | provision to hold the baterry  -> | provision to on and off machine |
+|  Pick the Load  -> |  proper gripping of the load |  |   |
+ |Drop the load-> |  assemble in line -> | Revert back to its original position after dropping |    |
+
+###  function tree
+                       ROBOTIC ARM   
+
+ | hold robotic arm -> |    Pick the Load  ->     | Drop the load -> |  
+| ----------        | ------ | ------ |
+| provision to rotate the robotic arm around the base  |   proper gripping of the load  |  assemble in line   | 
+| provision to hold the battery   |   | Revert back to its original position after dropping | 
+ | provision to on and off machine |
+
+
+                             
