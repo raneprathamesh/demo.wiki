@@ -17,7 +17,7 @@ Welcome to the demo wiki!
 ### MORPHOLOGICAL CHART
 | SL NO  | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4 |
 | ----- | ------ |  ---- | ------   | ----- |
-| FUNCTION 1 | ![pneumatic gripper](https://github.com/raneprathamesh/demo/blob/master/Pneumatic%20gripper.jpeg?raw=true)|![vaccum gripper](https://github.com/raneprathamesh/demo/blob/master/vaccum%20gripper.jpeg?raw=true) | 
+| FUNCTION 1 | ![pneumatic gripper](https://github.com/raneprathamesh/demo/blob/master/Pneumatic%20gripper.jpeg?raw=true)|![vaccum gripper](https://github.com/raneprathamesh/demo/blob/master/vaccum%20gripper.jpeg?raw=true) | ![servo gripper](https://github.com/raneprathamesh/demo/blob/master/servo%20gripper.jpeg?raw=true) |
 | FUNCTION 2 |                             
 | FUNCTION 3 |
 | FUNCTION 4 |
