@@ -17,7 +17,7 @@ Welcome to the demo wiki!
 ### MORPHOLOGICAL CHART
 | SL NO  | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4 |
 | ----- | ------ |  ---- | ------   | ----- |
-| FUNCTION 1 | ![;lm](https://github.com/raneprathamesh/demo/blob/master/WhatsApp%20Image%202020-02-01%20at%2010.27.00%20AM%20(1).jpeg?raw=true)| ![jhbjh](https://github.com/raneprathamesh/demo/blob/master/WhatsApp%20Image%202020-02-01%20at%2010.26.58%20AM.jpeg?raw=true) |![bjbj](https://github.com/raneprathamesh/demo/blob/master/WhatsApp%20Image%202020-02-01%20at%2010.26.59%20AM.jpeg?raw=true) |
+| FUNCTION 1 | ![pneumatic gripper](https://github.com/raneprathamesh/demo/blob/master/Pneumatic%20gripper.jpeg?raw=true)| 
 | FUNCTION 2 |                             
 | FUNCTION 3 |
 | FUNCTION 4 |
